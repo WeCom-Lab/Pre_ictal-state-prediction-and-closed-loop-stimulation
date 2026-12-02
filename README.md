@@ -15,7 +15,7 @@ included. This is a core-methods release, not an exact figure-reproduction relea
 2. `feature_extraction.py`: 18 features per channel: six within-channel
    normalized-envelope MVL-based PAC features, six log band powers, and six
    temporal power-variance features. Flatten in channel-major order:
-   six channels give 108 features; 16 contacts give 288.
+   six channels give 108 features.
 3. `model_training.py`: four classifiers, fold-specific standardization,
    class weighting, equal rank fusion, causal EMA, and nested grouped CV.
 4. `feature_attribution.py`: standardized Elastic-Net absolute coefficients
